@@ -1,0 +1,4 @@
+[20171029] R001
+	[20171029] cesarmades
+		[+] Initial release.
+		[+] I will start writing the changes from here, before this i was too lazy to do it.

@@ -1,0 +1,16 @@
+[Sprite]
+Texture=entry
+Frame0000=6
+Delay0000=0.025
+Frame0001=5
+Delay0001=0.025
+Frame0002=4
+Delay0002=0.025
+Frame0003=3
+Delay0003=0.025
+Frame0004=2
+Delay0004=0.025
+Frame0005=1
+Delay0005=0.025
+Frame0006=0
+Delay0006=999999
